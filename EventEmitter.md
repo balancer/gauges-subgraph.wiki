@@ -1,4 +1,4 @@
-EventEmitter is a contract which is deployed to all chains and help us to inject data into the Subgraph. It's possible to use this contract to set the preferential gauge, token's latest USD price, etc.
+EventEmitter is a contract which is deployed to all chains and help us to inject data into the Subgraph. It's possible to use this contract to set the preferential gauge, update rewards data, set token's latest USD price, etc.
 
 EventEmitter addresses can be found at the [gauges-subgraph/networks.yaml ](https://github.com/balancer/gauges-subgraph/blob/master/networks.yaml)file.
 
